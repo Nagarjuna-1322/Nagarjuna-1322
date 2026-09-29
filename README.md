@@ -15,15 +15,15 @@
 
 ## 👨‍💻 About Me
 
-* 🎓 B.Tech student specializing in **Artificial Intelligence & Machine Learning**
-* 🤖 Passionate about **AI, Machine Learning, Generative AI & AI Agents**
-* 💻 Learning and building applications using **Python, JavaScript, React & Node.js**
-* 🌐 Interested in **Full-Stack Web Development**
-* 🔥 Exploring **Generative AI and Agentic AI**
+* 🎓 B.Tech student specializing in **Artificial Intelligence & Machine Learning**.
+* 🤖 Passionate about **AI, Machine Learning, Generative AI & AI Agents**.
+* 💻 Learning and building applications using **Python, JavaScript, React & Node.js**.
+* 🌐 Interested in **Full-Stack Web Development**.
+* 🔥 Exploring **Generative AI and Agentic AI**.
 * 🚀 Building practical AI-powered applications and projects
-* 🏆 Participated in and helped organize **college hackathons and technical events**
-* 🌱 Currently improving my skills in **AI Engineering, Backend Development & Cloud Technologies**
-* 💡 I enjoy turning ideas into working products
+* 🏆 Participated in and helped organize **college hackathons and technical events**.
+* 🌱 Currently improving my skills in **AI Engineering, Backend Development & Cloud Technologies**.
+* 💡 I enjoy turning ideas into working products.
 
 ---
 
