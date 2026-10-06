@@ -137,19 +137,6 @@ The Streak Stats service supports the `user`, `theme`, and `hide_border` paramet
 
 ---
 
-## 🎯 2026 Goals
-
-* 🤖 Become a strong **AI/ML Engineer**
-* 🧠 Build advanced **Generative AI applications**
-* 🚀 Learn and build **AI Agents**
-* 🌐 Become stronger in **Full-Stack Development**
-* ☁️ Improve **Cloud & Backend Engineering**
-* 🏆 Participate in more hackathons
-* 💼 Build industry-ready projects
-* 🌍 Contribute to open-source projects
-* 📚 Maintain consistent GitHub contributions
-
----
 
 ## 💡 Current Focus
 
