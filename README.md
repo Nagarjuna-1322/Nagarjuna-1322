@@ -23,7 +23,7 @@
 * 🚀 Building practical AI-powered applications and projects
 * 🏆 Participated in and helped organize **college hackathons and technical events**.
 * 🌱 Currently improving my skills in **AI Engineering, Backend Development & Cloud Technologies**.
-* 💡 I enjoy turning ideas into working products.
+* 💡 I enjoy turning ideas into working products. 
 
 ---
 
