@@ -78,44 +78,9 @@ Cloud & Firebase             █████████████░░░░
 <img src="https://skillicons.dev/icons?i=vscode,git,github,figma,postman" />
 </p>
 
----
 
-## 🚀 Featured Projects
 
-### 🎓 ScholarAI — AI Scholarship Finder
 
-An AI-powered platform designed to help students discover scholarships from **government and private organizations** in one place.
-
-**Tech Stack:**
-
-`React` `Node.js` `Firebase` `AI` `Tailwind CSS`
-
-**Highlights:**
-
-* 🔍 Scholarship discovery
-* 🎓 Student-focused platform
-* 🤖 AI-powered assistance
-* 🔥 Firebase backend
-* 📱 Responsive web interface
-
----
-
-### 🧭 AI-Driven Career Path Predictor
-
-An AI-based application that helps users explore suitable career paths based on their skills, interests and career preferences.
-
-**Tech Stack:**
-
-`Python` `AI/ML` `React` `JavaScript`
-
-**Highlights:**
-
-* 🧠 AI-based career recommendations
-* 📊 Skill analysis
-* 🎯 Career path suggestions
-* 💻 Interactive web interface
-
----
 
 ## 🔥 GitHub Streak
 
